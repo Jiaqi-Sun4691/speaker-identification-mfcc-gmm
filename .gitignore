@@ -1,0 +1,7 @@
+# 录音是生物特征，不进仓库
+*.wav
+*.dat
+*.mat
+.DS_Store
+live_recordings/
+data/
